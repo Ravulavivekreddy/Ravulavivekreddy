@@ -1,69 +1,40 @@
-# Hi there 👋, I'm Ravula Vivek Reddy
+# Hi, I'm Ravula Vivek Reddy 👋
 
-### 👨‍💻 Full-Stack Developer | AI/NLP Enthusiast | Problem Solver
+**B.E. Information Technology (2026), MVSR Engineering College, Hyderabad** · GPA 8.29/10
+Python · React · SQL · Generative AI (OCI certified) · Open to fresher roles in software engineering, data and AI/ML
 
-**"Motivated software developer with a strong foundation in Python, ReactJS, and full-stack development. I enjoy turning complex algorithms and data structures into functional, scalable applications."**
-
----
-
-## 🌟 Quick Overview
-
-- 🔭 **Focus:** Building AI-powered interfaces and optimizing backend performance.
-- 🌱 **Learning:** Deep diving into **Generative AI** and **Oracle Cloud Infrastructure** concepts.
-- 💡 **Specialties:** Python, ReactJS, Data Structures, Algorithms, and Full-Stack Development.
-- 🤝 **Collaboration:** Seeking opportunities to contribute to open-source projects, particularly those involving NLP/NER or system design.
-- 📧 **Contact:** ravulavivekreddy7@gmail.com |
+[LinkedIn](https://www.linkedin.com/in/ravula-vivek-reddy-2b49aa286/) · [LeetCode](https://leetcode.com/u/RavulaVivekreddy/) · Hyderabad, India
 
 ---
 
-## 🛠️ Technical Toolkit
+## What I've built
 
-A comprehensive view of the technologies and concepts I work with:
+**Field records & outreach web app (freelance, 2026, private client code)**
+Worked in a small team on a Progressive Web App used by 60 field staff to manage 17,000+ records across 48 wards.
+React · Supabase (PostgreSQL) · Capacitor (Android) · plus a Python + SQLite search tool with phonetic name matching.
+*(Code is private because it holds client data.)*
 
-| Category | Skills & Tools |
-| :--- | :--- |
-| **Languages** | **Python**, **JavaScript**, C, C++, Java, SQL |
-| **Web Tech** | **ReactJS**, Redux, HTML, CSS, REST APIs |
-| **AI/ML/NLP** | **Lang Chain**, **NER** (Named Entity Recognition), Natural Language Workflows |
-| **CS Fundamentals**| **Data Structures**, **Algorithms**, Time Complexity, OOP, System Design |
-| **Tools/Concepts**| Git, **GitHub**, Jupyter, Google Colab, VS Code, Full-Stack Development |
-| **Certifications**| Google Android Development, Oracle Cloud Infrastructure 2025 Generative AI Professional |
+**Public projects here**
 
----
+| Project | What it does | Tech |
+|---|---|---|
+| [placefinderbyname](https://github.com/Ravulavivekreddy/placefinderbyname) | Finds place names in Hindi/English (code-mixed) sentences with NER, then fixes misspellings with fuzzy matching | Python, Spark NLP (BERT NER), Hugging Face Transformers, Levenshtein, Streamlit |
+| [indian-rulers-legacy](https://github.com/Ravulavivekreddy/indian-rulers-legacy) | Web app on Indian kingdoms and rulers with a timeline and kingdom detail pages | React, TypeScript, Vite, Tailwind, shadcn/ui, Supabase |
+| [chatbot](https://github.com/Ravulavivekreddy/chatbot) | Telegram bot with commands and rule-based replies, ready to deploy (Docker, Railway, Render) | Python, python-telegram-bot |
+| [passwordsuggester](https://github.com/Ravulavivekreddy/passwordsuggester) | Desktop password generator with one-click copy | Python, Tkinter, pyperclip |
+| [chatwithdata](https://github.com/Ravulavivekreddy/chatwithdata) | My notebooks from the DeepLearning.AI course *LangChain: Chat with Your Data* (RAG: loading, splitting, embeddings, retrieval, QA, chat) | Python, LangChain |
 
-## ✨ Featured Projects
+## Skills
 
-Details on my most impactful work, demonstrating both frontend and backend expertise:
+- **Languages:** Python, SQL, JavaScript, C
+- **Web:** React, HTML, CSS, Flask, REST APIs
+- **Data & AI:** Pandas, OpenCV, face_recognition, LangChain, NER
+- **Databases:** PostgreSQL (Supabase), MySQL, SQLite
+- **Tools:** Git, GitHub, Jupyter, Google Colab, VS Code
+- **Fundamentals:** Data structures & algorithms, OOP
 
-### 1. Chat with Your Data
-*Lang Chain, Python, ReactJS, Natural Language Workflows*
+## Certifications & more
 
-- Built an **AI-powered data interface** using LangChain and transformers to enable efficient document querying and summarization.
-- **Optimized retrieval speed by 40%** by refining vector search and chunking logic.
-- Reduced query latency by **30%** by implementing a modular Python backend for natural language workflows and data processing.
-- Developed a responsive ReactJS frontend supporting **200+ daily active users**.
-
-### 2. Place Finder by Name
-*HTML, CSS, JavaScript, Python, Leaflet.js, NER*
-
-- Created a web application that identifies and maps places mentioned in user-entered text using **Named Entity Recognition (NER)**, capable of processing **500+ queries per day**.
-- Used JavaScript and Leaflet.js to develop interactive maps and visualizations, **improving user engagement by 25%**.
-- Built a Python backend to parse text and integrate with mapping APIs, supporting up to **10,000 mapped locations**.
-
----
-
-## 🎯 Achievements & Traits
-
-- **Performance Optimization:** As part of a 4-member team, I developed RESTful API services that successfully **reduced data retrieval latency by 25%**.
-- **Key Traits:** Skilled in debugging both frontend and backend code, with clear and direct communication in team settings.
-- **Leadership/Discipline:** Earned an **NCC 'B' Certificate** after completing 2 years of training and leadership programs (2022).
-
----
-
-## 🔥 My GitHub Stats
-
-Showcasing my activity, top languages, and contribution streak.
-
-| GitHub Stats | Top Languages | Contribution Streak |
-| :--- | :--- | :--- |
-| [![Ravulavivekreddy's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ravulavivekreddy&show_icons=true&theme=dark&hide_title=true)](https://github.com/Ravulavivekreddy) | [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ravulavivekreddy&layout=compact&theme=dark&hide_title=true)](https://github.com/Ravulavivekreddy) | [![GitHub Streak](https://streak-stats.demolab.com/?user=Ravulavivekreddy&theme=tokyonight)](https://git.io/streak-stats) |
+- Oracle Cloud Infrastructure 2025 Certified Generative AI Professional
+- Google Android Development (2024)
+- NCC 'B' Certificate (2022)
