@@ -19,7 +19,7 @@ React · Supabase (PostgreSQL) · Capacitor (Android) · plus a Python + SQLite 
 | Project | What it does | Tech |
 |---|---|---|
 | [placefinderbyname](https://github.com/Ravulavivekreddy/placefinderbyname) | Finds place names in Hindi/English (code-mixed) sentences with NER, then fixes misspellings with fuzzy matching | Python, Spark NLP (BERT NER), Hugging Face Transformers, Levenshtein, Streamlit |
-| [indian-rulers-legacy](https://github.com/Ravulavivekreddy/indian-rulers-legacy) | Web app on Indian kingdoms and rulers with a timeline and kingdom detail pages | React, TypeScript, Vite, Tailwind, shadcn/ui, Supabase |
+| [indian-rulers-legacy](https://github.com/Ravulavivekreddy/indian-rulers-legacy) | Web app on Indian kingdoms and rulers with a timeline and kingdom detail pages ([live demo](https://indian-rulers-legacy.vercel.app)) | React, TypeScript, Vite, Tailwind, shadcn/ui, Supabase |
 | [chatbot](https://github.com/Ravulavivekreddy/chatbot) | Telegram bot with commands and rule-based replies, ready to deploy (Docker, Railway, Render) | Python, python-telegram-bot |
 | [passwordsuggester](https://github.com/Ravulavivekreddy/passwordsuggester) | Desktop password generator with one-click copy | Python, Tkinter, pyperclip |
 | [chatwithdata](https://github.com/Ravulavivekreddy/chatwithdata) | My notebooks from the DeepLearning.AI course *LangChain: Chat with Your Data* (RAG: loading, splitting, embeddings, retrieval, QA, chat) | Python, LangChain |
